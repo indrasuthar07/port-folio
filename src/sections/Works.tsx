@@ -7,6 +7,7 @@ import talksy from '../assets/talksy.png';
 import quiz from '../assets/quiz.png';
 import lockr from '../assets/lockr.png';
 import aether from '../assets/aether.png'
+import cmdora from '../assets/cmdora.png'
 
 const Works: React.FC = () => {
   const projects = [
